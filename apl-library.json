@@ -1,0 +1,20 @@
+{
+  "name": "mautrix",
+  "package": "mautrix",
+  "version": "1.0.0",
+  "title": "مكتبة mautrix — مكتبة mautrix للغة APL للغة APL",
+  "description": "مكتبة mautrix للغة APL. كلمات عربية للغة APL تلف حزمة mautrix.",
+  "entry": "mautrix_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mautrix"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mautrix"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mautrix"
+}
